@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Circuit Siege</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
+    <!-- p5.collide2D addon: AABB / line-rect collision helpers -->
+    <script src="https://unpkg.com/p5.collide2d"></script>
+
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <main></main>
+
+    <!-- shared utilities first -->
+    <script src="src/Utils/helpers.js"></script>
+
+    <!-- world -->
+    <script src="src/World/Wall.js"></script>
+    <script src="src/World/arenas.js"></script>
+
+    <!-- entities -->
+    <script src="src/Entities/Bolt.js"></script>
+    <script src="src/Entities/EnergyCell.js"></script>
+    <script src="src/Entities/Particle.js"></script>
+
+    <!-- actors -->
+    <script src="src/Player/PlayerBot.js"></script>
+    <script src="src/Player/EnemyBot.js"></script>
+
+    <!-- systems -->
+    <script src="src/Systems/upgrades.js"></script>
+
+    <!-- main loop (defines setup/draw, runs last) -->
+    <script src="sketch.js"></script>
+  </body>
+</html>

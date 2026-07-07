@@ -1,0 +1,26 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: radial-gradient(circle at 50% 38%, #23283a 0%, #0e0f14 100%);
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+main {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.08),
+    0 24px 70px rgba(0, 0, 0, 0.6);
+}
+
+canvas {
+  display: block;
+}
