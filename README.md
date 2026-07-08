@@ -41,6 +41,12 @@ No build step. Just open `index.html` in any modern browser. (If sound
 doesn't play immediately, click once — browsers require a user gesture
 before starting audio.)
 
+**Another Option — GitHub Pages:** 
+
+1. Push this folder to a GitHub repository.
+2. **Settings → Pages → Source:** `main` branch, `/ (root)` folder → **Save**.
+3. Your game goes live at `https://<your-username>.github.io/<your-repo-name>/`.
+
 ## Project structure
 
 ```text
